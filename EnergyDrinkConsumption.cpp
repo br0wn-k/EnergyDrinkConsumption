@@ -9,8 +9,8 @@ using namespace std;
 
 int main()
 {
-	// totalPer and perCitrus are written without decimals because we're approximating the number 
-	// of people, not using exact percentages.
+// totalPer and perCitrus are written using int because we're approximating the number 
+// of people, not using exact percentages.
 
 	int totalNum = 16500;
 	double percent = 0.15;
